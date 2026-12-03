@@ -9,7 +9,7 @@ API service providers simplify interaction with the Ronin network by offering AP
 
 [coinstats.app/api](https://coinstats.app/api?utm_source=ronin&utm_medium=ecosystem_listing)
 
-CoinStats provides a REST API for wallet balances on 120+ blockchains, including Ronin (connection ID `ronin-wallet`), plus token prices and market data from 200+ exchanges.
+CoinStats provides a REST API for wallet balances and DeFi positions on 120+ blockchains, including Ronin (connection ID `ronin-wallet`), plus token prices and market data from 200+ exchanges.
 
 |                |     |
 | -------------- | --- |
